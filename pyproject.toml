@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biohelix"
+version = "0.1.0"
+description = "Constitutive DNA context-residual ledger for research. Not a sequencer, classifier, or medical device."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Marcus Scott Okutsu", email = "marcus.okutsu@gmail.com" }]
+keywords = ["dna", "residual", "research", "sipr", "biohelix"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+biohelix = "biohelix.cli:main"
+[project.urls]
+Repository = "https://github.com/marcusokutsu-blip/BioHelix"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
